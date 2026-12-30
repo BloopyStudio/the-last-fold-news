@@ -50,3 +50,9 @@ Só quem tem uma versão mais antiga que essa vê o aviso, e ele some quando a p
 - O jogo mostra até 8 avisos, na ordem do arquivo. Para apagar todos, deixe só `[]`.
 - Se o arquivo tiver um erro, o jogo continua mostrando a última lista boa.
 - Emojis dentro do texto não aparecem no jogo.
+
+## O aviso não apareceu no jogo?
+
+1. Veja em [Actions](https://github.com/BloopyStudio/the-last-fold-news/actions) se a última publicação ficou verde. Amarelo é na fila ou em andamento; vermelho é erro.
+2. Abra o [arquivo publicado](https://bloopystudio.github.io/the-last-fold-news/novidades.json). Se o aviso novo já estiver lá, abra o jogo de novo.
+3. Se ele estiver lá e não aparecer no jogo, procure uma vírgula ou aspas faltando no `novidades.json`.
